@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<title>Empanada City</title>
+<meta name="claude:search" content="Promotional one-page website for Empanada City, an Argentine empanada counter inside the Bunkert bar in Budapest. Night-violet design with a flickering neon sign title, a round C-shaped empanada logo, six flavours, three combos with photos, the founder's empanada story as a timeline and the address. 1980s Miami neon look. Hungarian, English and Spanish.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Argentin empanadák a Bunkertben, Budapesten. Hat íz, kombók, frissen sütve. Mozsár utca 9. Nyitás: 2027. március.">
+<meta property="og:title" content="Empanada City">
+<meta property="og:description" content="Argentin empanadák a Bunkertben. Mozsár utca 9, Budapest.">
+<meta property="og:image" content="img/og.jpg">
+<meta name="theme-color" content="#140932">
+<link rel="icon" href="img/logo-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Mr+Dafoe&family=Outfit:wght@400;500&display=swap">
+<style>
+:root{color-scheme:dark;--night:#140932;--deep:#0c0522;--card:#21104d;--line:#35206e;--violet:#5b2a86;--pink:#ff2d95;--pinkl:#ff8ac4;--turq:#19e3d1;--orange:#ff8a3d;--sun:#ffd23f;--ink:#f6eefe;--soft:#cbbfe6;--light:#fff7fc}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px;overflow-x:clip}
+body{margin:0;background:var(--night);color:var(--ink);font:400 17px/1.6 Outfit,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,figure,ol{margin:0}
+h2{font:700 clamp(34px,4.8vw,58px)/1.04 Fredoka,sans-serif;letter-spacing:-.01em;text-wrap:balance}
+img{display:block;max-width:100%;height:auto}
+.in{max-width:1200px;margin:auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 26px;border-radius:99px;font:600 17px Fredoka,sans-serif;text-decoration:none;background:var(--sun);color:var(--night);transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px);background:#fff}
+.btn.ghost{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--night)}
+:focus-visible{outline:3px solid var(--turq);outline-offset:3px;border-radius:6px}
+.script{font-family:'Mr Dafoe',cursive;font-weight:400}
+@keyframes buzz{0%,4%,7%,10%{opacity:.25}2%,5%,9%,11%,70%,72%,100%{opacity:1}71%{opacity:.4}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:9;background:rgba(20,9,50,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header .in{display:flex;align-items:center;gap:8px 30px;min-height:72px}
+.logo{display:flex;align-items:center;gap:10px;margin-right:auto;color:var(--ink);text-decoration:none;font:700 19px Fredoka,sans-serif;letter-spacing:.02em}
+.logo img{width:48px;height:48px}
+nav{display:flex;gap:26px}
+nav a{color:var(--ink);text-decoration:none;font:500 16px Fredoka,sans-serif;padding:10px 0}
+nav a:hover{color:var(--sun)}
+.lang{display:flex}
+.lang button{min-width:42px;min-height:44px;border:0;background:none;color:var(--soft);font:500 15px Fredoka,sans-serif;cursor:pointer}
+.lang button[aria-pressed=true]{color:var(--sun);box-shadow:inset 0 -3px var(--sun)}
+header .btn{min-height:44px;padding:0 20px;font-size:16px;background:var(--pink);color:#fff}
+header .btn:hover{background:var(--pinkl);color:var(--night)}
+@media(max-width:940px){nav{display:none}}
+@media(max-width:560px){header .btn{display:none}.logo span{display:none}header .in{padding:0 12px 0 16px}}
+</style>
+<header><div class="in">
+<a class="logo" href="#top" aria-label="Empanada City"><img src="img/logo-icon.svg" alt="" width="48" height="48"><span>EMPANADA CITY</span></a>
+<nav><a href="#izek" data-t="n1">Ízek</a><a href="#kombo" data-t="n2">Kombók</a><a href="#tortenet" data-t="n3">Történetünk</a><a href="#hol" data-t="n4">Hol vagyunk</a></nav>
+<div class="lang" role="group" aria-label="Nyelv / Language / Idioma"><button data-l="hu" aria-pressed="true">HU</button><button data-l="en" aria-pressed="false">EN</button><button data-l="es" aria-pressed="false">ES</button></div>
+<a class="btn" href="#hol" data-t="go">Így találsz ide</a>
+</div></header>
+
+<main id="top">
+<style>
+.hero{position:relative;overflow:hidden;background:radial-gradient(60% 70% at 85% 30%,rgba(255,45,149,.32),transparent 70%),radial-gradient(50% 60% at 10% 90%,rgba(25,227,209,.18),transparent 70%),var(--night)}
+.hero .in{display:grid;grid-template-columns:1fr 1.05fr;gap:40px 56px;align-items:center;padding-top:clamp(40px,7vw,88px);padding-bottom:clamp(56px,8vw,104px)}
+.sign{position:relative;display:inline-block;margin-bottom:clamp(30px,4vw,48px)}
+.sign .e{display:block;font:700 clamp(48px,6.6vw,92px)/.9 Fredoka,sans-serif;letter-spacing:.01em;color:#fff6c9;text-shadow:0 0 2px #fff,0 0 10px var(--sun),0 0 28px var(--sun),0 0 60px rgba(255,138,61,.7)}
+.sign .e i{font-style:normal}
+.sign .e i:nth-child(3){animation:buzz 5s steps(1) infinite}
+.sign .e i:nth-child(7){animation:buzz 7s steps(1) 1.3s infinite}
+.sign .c{display:block;font-size:clamp(76px,10vw,132px);line-height:.8;margin:-.04em 0 0 1.3em;transform:rotate(-7deg);color:#ffd2ea;text-shadow:0 0 2px #fff,0 0 12px var(--pink),0 0 34px var(--pink),0 0 70px var(--pink);animation:buzz 6s steps(1) .6s infinite}
+.hero p.lead{font-size:clamp(18px,1.8vw,21px);line-height:1.5;color:var(--soft);max-width:30em}
+.act{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:30px}
+.pill{display:inline-flex;align-items:center;gap:10px;margin-top:26px;padding:8px 16px 8px 12px;border-radius:99px;background:rgba(25,227,209,.12);color:var(--turq);font:500 16px Fredoka,sans-serif}
+.pill::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--turq);box-shadow:0 0 10px var(--turq)}
+.photo{position:relative}
+.photo>img:first-child{width:100%;aspect-ratio:4/3.2;object-fit:cover;border-radius:32px;box-shadow:0 0 0 2px rgba(255,45,149,.55),0 0 40px rgba(255,45,149,.35),0 30px 60px -20px #000}
+.photo .badge{position:absolute;left:-28px;bottom:-28px;width:clamp(96px,11vw,132px);height:auto;filter:drop-shadow(0 10px 20px rgba(0,0,0,.45));transform:rotate(-8deg)}
+@media(max-width:860px){.hero .in{grid-template-columns:minmax(0,1fr)}.photo{margin:0 6px 20px}.photo .badge{left:auto;right:-6px}}
+</style>
+<section class="hero"><div class="in">
+<div>
+<h1 class="sign" aria-label="Empanada City"><span class="e" aria-hidden="true"><i>E</i><i>M</i><i>P</i><i>A</i><i>N</i><i>A</i><i>D</i><i>A</i></span><span class="c script" aria-hidden="true">City</span></h1>
+<p class="lead" data-t="sub">Frissen sült argentin empanadák a Bunkertben, az Oktogon közelében. Hat íz, kombók, és egy kis Miami az éjszakában.</p>
+<div class="act"><a class="btn" href="#kombo" data-t="cta1">Nézd meg a kombókat</a><a class="btn ghost" href="#izek" data-t="cta2">Az ízek</a></div>
+<p class="pill" data-t="open">Nyitás: 2027. március</p>
+</div>
+<figure class="photo"><img src="img/hero.jpg" width="1400" height="933" alt="Sült empanadák kőpulton, rózsaszín és türkiz neonfényben" data-a="hero"><img class="badge" src="img/logo-badge.svg" alt="" width="132" height="132"></figure>
+</div></section>
+
+<style>
+.tape{background:var(--sun);color:var(--night);overflow:hidden;white-space:nowrap;font:700 20px/1 Fredoka,sans-serif;padding:16px 0;transform:rotate(-1.2deg);margin:-14px 0 0;position:relative;z-index:2}
+.tape div{display:inline-block;animation:roll 40s linear infinite}
+.tape span{margin:0 22px}
+.tape b{color:var(--pink);margin:0 4px}
+@keyframes roll{to{transform:translateX(-50%)}}
+</style>
+<div class="tape" aria-hidden="true"><div><span>Carne premium</span><b>●</b><span>Cheeseburger</span><b>●</b><span>Jamón y queso</span><b>●</b><span>Cerdo BBQ</span><b>●</b><span>Espinaca y ricota</span><b>●</b><span>Pollo al paprika</span><b>●</b><span>Carne premium</span><b>●</b><span>Cheeseburger</span><b>●</b><span>Jamón y queso</span><b>●</b><span>Cerdo BBQ</span><b>●</b><span>Espinaca y ricota</span><b>●</b><span>Pollo al paprika</span><b>●</b></div></div>
+
+<style>
+#izek{padding-top:clamp(80px,10vw,128px);padding-bottom:clamp(80px,10vw,120px)}
+.top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px 40px;margin-bottom:clamp(36px,5vw,56px)}
+.top p{color:var(--soft);max-width:28em}
+.price{font:700 clamp(30px,3.4vw,42px)/1 Fredoka,sans-serif;color:var(--sun);white-space:nowrap}
+.price small{font:500 17px Outfit,sans-serif;color:var(--soft)}
+.menu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.menu figure{background:var(--card);border-radius:26px;padding:16px 16px 24px;border:1px solid var(--line);transition:transform .2s,border-color .2s}
+.menu figure:hover{transform:translateY(-4px);border-color:var(--c)}
+.pic{position:relative;display:grid;place-items:center;aspect-ratio:16/10;border-radius:18px;background:radial-gradient(circle at 50% 70%,var(--c),transparent 72%),#170a3a;margin-bottom:18px;overflow:hidden}
+.pic img{width:84%;filter:drop-shadow(0 14px 14px rgba(0,0,0,.45))}
+.pic svg{width:58%}
+.menu h3{font:600 22px/1.25 Fredoka,sans-serif;margin:0 8px 4px}
+.menu p{color:var(--soft);margin:0 8px;font-size:16px}
+.note{margin-top:34px;color:var(--soft);font-size:16px}
+@media(max-width:900px){.menu{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.menu{gap:14px}.menu figure{padding:10px 10px 18px;border-radius:20px}.menu h3{font-size:18px;margin:0 4px 2px}.menu p{font-size:14px;line-height:1.45;margin:0 4px}.pic{margin-bottom:12px}}
+</style>
+<section id="izek" class="in">
+<div class="top"><div><h2 data-t="h1">Hat íz, egy félhold</h2></div><p class="price">790 Ft <small data-t="each">/ darab</small></p></div>
+<div class="menu">
+<figure style="--c:rgba(255,138,61,.55)"><div class="pic"><svg viewBox="0 0 200 110" fill="none" stroke="#ffd23f" stroke-width="5" stroke-linecap="round" aria-hidden="true" style="filter:drop-shadow(0 0 8px #ff8a3d)"><path d="M14 100C14 50 52 14 100 14s86 36 86 86Z"/><path d="M30 100c2-38 32-68 70-68s68 30 70 68" stroke-dasharray="2 12"/></svg></div><h3 data-t="f1">Marhahúsos prémium</h3><p data-t="d1">Marhahús, a legismertebb argentin töltelék.</p></figure>
+<figure style="--c:rgba(255,210,63,.5)"><div class="pic"><img src="img/cheeseburger.webp" width="640" height="420" loading="lazy" alt=""></div><h3 data-t="f2">Cheeseburger</h3><p data-t="d2">Marhahús, cheddar sajt, hagyma.</p></figure>
+<figure style="--c:rgba(255,45,149,.55)"><div class="pic"><img src="img/sajtos-sonkas.webp" width="640" height="420" loading="lazy" alt=""></div><h3 data-t="f3">Sajtos-sonkás</h3><p data-t="d3">Főtt sonka, gouda és mozzarella.</p></figure>
+<figure style="--c:rgba(155,92,255,.6)"><div class="pic"><img src="img/tepett-sertes-bbq.webp" width="640" height="420" loading="lazy" alt="" style="width:74%"></div><h3 data-t="f4">Tépett sertés BBQ</h3><p data-t="d4">Lassan főtt sertéshús, BBQ-szósz, hagyma.</p></figure>
+<figure style="--c:rgba(25,227,209,.5)"><div class="pic"><img src="img/spenotos-ricottas.webp" width="640" height="420" loading="lazy" alt="" style="width:78%"></div><h3 data-t="f5">Spenótos-ricottás</h3><p data-t="d5">Húsmentes: spenót, sajt, hagyma.</p></figure>
+<figure style="--c:rgba(255,138,61,.55)"><div class="pic"><img src="img/csirkepaprikas.webp" width="900" height="576" loading="lazy" alt="" style="width:76%"></div><h3 data-t="f6">Csirkepaprikás</h3><p data-t="d6">Csirkecomb, pirospaprika, paradicsom, hagyma.</p></figure>
+</div>
+<p class="note" data-t="note">Mellé üdítőt és vizet is kapsz. Allergénekről kérdezz minket a pultnál.</p>
+</section>
+
+<style>
+#kombo{background:var(--deep);padding:clamp(80px,10vw,128px) 0}
+.combos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.combo{position:relative;border-radius:28px;overflow:hidden;background:var(--card);box-shadow:0 0 0 2px var(--c),0 0 34px -6px var(--c);display:flex;flex-direction:column}
+.combo img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.combo div{padding:22px 24px 26px;display:flex;flex-direction:column;gap:6px;flex:1}
+.combo h3{font:700 30px/1 Fredoka,sans-serif;color:var(--c)}
+.combo p{color:var(--soft)}
+.combo strong{align-self:flex-start;margin-top:auto;padding:8px 16px;border-radius:99px;background:var(--c);color:var(--night);font:700 22px Fredoka,sans-serif}
+.combo .tag{position:absolute;top:16px;right:16px;padding:6px 14px;border-radius:99px;background:var(--night);color:var(--c);font:600 15px Fredoka,sans-serif}
+.small{margin-top:24px;font-size:15px;color:var(--soft)}
+@media(max-width:900px){.combos{grid-template-columns:minmax(0,1fr);max-width:520px}}
+</style>
+<section id="kombo"><div class="in">
+<div class="top"><div><h2><span data-t="h2">Kombók</span> <span class="script" style="color:var(--pinkl);font-size:1.3em;text-shadow:0 0 18px var(--pink)" data-t="h2s">éhes estékre</span></h2></div><p data-t="h2p">Empanada, üdítő, chimichurri és salsa golf. Válassz egy kombót, és a többit mi intézzük.</p></div>
+<div class="combos">
+<article class="combo" style="--c:#ffd23f"><img src="img/combo-solo.jpg" width="900" height="900" loading="lazy" alt="Három empanada papírdobozban, egy üdítő és két szósz rózsaszín háttéren" data-a="c1"><div><h3>Solo</h3><p data-t="c1">3 empanada és egy üdítő, chimichurrival és salsa golffal.</p><strong>2.690 Ft</strong></div></article>
+<article class="combo" style="--c:#19e3d1"><span class="tag" data-t="pop">Kedvenc</span><img src="img/combo-duo.jpg" width="1000" height="667" loading="lazy" alt="Hat empanada egy tálcán, két üdítő és szószok" data-a="c2"><div><h3>Dúo</h3><p data-t="c2">6 empanada és két üdítő. Kettőnek, vagy egy nagyon éhes embernek.</p><strong>5.290 Ft</strong></div></article>
+<article class="combo" style="--c:#ff2d95"><img src="img/combo-docena.jpg" width="900" height="900" loading="lazy" alt="Tizenkét empanada nyitott dobozban" data-a="c3"><div><h3>Docena</h3><p data-t="c3">12 empanada dobozban, a társaságnak vagy otthonra.</p><strong>8.490 Ft</strong></div></article>
+</div>
+<p class="small" data-t="cn">Példa árak, a nyitás előtt véglegesítjük.</p>
+</div></section>
+
+<style>
+#empanada{background:var(--light);color:var(--night)}
+#empanada .in{display:grid;grid-template-columns:1fr 1.05fr;gap:48px clamp(40px,7vw,96px);align-items:center;padding-top:clamp(80px,10vw,120px);padding-bottom:clamp(80px,10vw,120px)}
+#empanada h2{margin-bottom:24px}
+#empanada p{color:#4d4268;font-size:18px}
+#empanada p+p{margin-top:14px}
+#empanada img{width:100%;aspect-ratio:1/1.05;object-fit:cover;border-radius:999px 999px 28px 28px}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.facts span{padding:8px 16px;border-radius:99px;background:#fff;box-shadow:inset 0 0 0 2px #eadff6;font:600 16px Fredoka,sans-serif;color:var(--violet)}
+@media(max-width:860px){#empanada .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="empanada"><div class="in">
+<img src="img/kezben.jpg" width="864" height="880" loading="lazy" alt="Kettényitott spenótos empanada két kézben, mellette saláta és mártások" data-a="hand">
+<div><h2 data-t="h3">Mi az az empanada?</h2>
+<p data-t="p1">Argentína kézbe való étele: búzalisztes tészta, benne a töltelék, félhold alakúra hajtva. Nálunk sütőben sül, nem olajban.</p>
+<p data-t="p2">A fodros szélét repulguénak hívják. Ez zárja le a tésztát, és Argentínában a mintájából sokszor azt is tudni, mi van benne. Ez a fodor lett a logónk C betűje.</p>
+<div class="facts"><span data-t="k1">85 gramm</span><span data-t="k2">Sütőben sütve</span><span data-t="k3">Evőeszköz nélkül</span></div></div>
+</div></section>
+
+<style>
+#tortenet{position:relative;overflow:hidden;padding:clamp(80px,10vw,128px) 0}
+#tortenet .top p{max-width:34em}
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;position:relative}
+.steps::before{content:"";position:absolute;left:0;right:0;top:15px;height:2px;background:linear-gradient(90deg,var(--turq),var(--pink),var(--orange),var(--sun))}
+.steps li{position:relative;padding-top:50px}
+.steps li::before{content:"";position:absolute;left:0;top:4px;width:24px;height:24px;border-radius:50%;background:var(--night);border:3px solid var(--turq)}
+.steps li:nth-child(2)::before{border-color:var(--pink)}.steps li:nth-child(3)::before{border-color:var(--orange)}
+.steps li:last-child::before{border-color:var(--sun);background:var(--sun);box-shadow:0 0 18px var(--sun)}
+.steps b{display:block;font:700 30px/1 Fredoka,sans-serif;color:var(--sun);margin-bottom:10px}
+.steps h3{font:600 21px/1.25 Fredoka,sans-serif;margin-bottom:8px}
+.steps p{color:var(--soft);font-size:16px}
+@media(max-width:900px){.steps{grid-template-columns:minmax(0,1fr);gap:0}.steps::before{left:11px;right:auto;top:8px;bottom:8px;width:2px;height:auto;background:linear-gradient(var(--turq),var(--pink),var(--orange),var(--sun))}.steps li{padding:0 0 30px 48px}.steps li::before{top:2px}}
+</style>
+<section id="tortenet"><div class="in">
+<div class="top"><div><h2 data-t="h4">Empanadák Budapesten, 2019 óta</h2></div><p data-t="h4p">Az Empanada City mögött egy Budapesten élő argentin áll, aki évek óta azon dolgozik, hogy a város megszeresse az empanadát.</p></div>
+<ol class="steps">
+<li><b>2019</b><h3>Empanada Story</h3><p data-t="s1">Megnyílik az Empanada Story a Nyugatinál. Helyben és házhoz is: a Wolton és a NetPincéren.</p></li>
+<li><b>2022</b><h3 data-t="s2t">Ezer rendelés felett</h3><p data-t="s2">Csak 2022 novemberében és decemberében több mint 1.200 rendelést szállítottunk ki a Nyugatiból.</p></li>
+<li><b data-t="s3y">Utána</b><h3>Gusta</h3><p data-t="s3">Argentinok és magyarok közösen elindítják a Gustát: saját receptek, tartósítószer nélkül, több mint 20 íz éttermeknek és cateringnek.</p></li>
+<li><b>2027</b><h3>Empanada City</h3><p data-t="s4">A Gusta empanadái saját pultot kapnak a Bunkert boltíves termében, az Oktogon közelében.</p></li>
+</ol>
+</div></section>
+
+<style>
+.city{position:relative}
+.city img{width:100%;height:min(46vw,620px);min-height:340px;object-fit:cover;object-position:60% 45%}
+.city::after{content:"";position:absolute;inset:0;background:linear-gradient(var(--night),rgba(91,42,134,.35) 30%,rgba(255,45,149,.12) 60%,var(--night))}
+.city p{position:absolute;z-index:1;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;font-size:clamp(56px,9vw,120px);line-height:1;color:#ffd2ea;text-shadow:0 0 2px #fff,0 0 14px var(--pink),0 0 44px var(--pink);padding:0 16px}
+</style>
+<section class="city"><img src="img/naplemente.jpg" width="1535" height="730" loading="lazy" alt="Barátok empanadát esznek egy teraszon naplementében, szemben a Parlamenttel" data-a="city"><p class="script" data-t="h5">Edd meg itt, vagy vidd a városba</p></section>
+
+<style>
+#hol .in{display:grid;grid-template-columns:1.1fr 1fr;gap:48px 72px;align-items:center;padding-top:clamp(72px,9vw,112px);padding-bottom:clamp(80px,10vw,120px)}
+#hol h2{margin-bottom:24px}
+#hol address{font:600 clamp(24px,2.6vw,32px)/1.3 Fredoka,sans-serif;font-style:normal;color:var(--turq);margin-bottom:18px}
+#hol p{color:var(--soft);max-width:32em;margin-bottom:30px}
+.card{justify-self:center;width:min(100%,420px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,rgba(255,210,63,.25),transparent 65%)}
+.card img{width:78%;filter:drop-shadow(0 20px 30px rgba(0,0,0,.5))}
+footer{border-top:1px solid var(--line)}
+footer .in{display:flex;flex-wrap:wrap;align-items:center;gap:10px 32px;padding-top:26px;padding-bottom:30px;font-size:15px;color:var(--soft)}
+footer a{color:var(--ink)}
+footer .logo{margin-right:auto}
+@media(max-width:860px){#hol .in{grid-template-columns:minmax(0,1fr)}.card{width:min(80%,320px)}}
+</style>
+<section id="hol"><div class="in">
+<div><h2 data-t="h6">A Bunkert bárban vagyunk</h2>
+<address>Mozsár utca 9<br>1066 Budapest</address>
+<p data-t="p6">Az Oktogon közelében, a bár boltíves termében. 2027 márciusában nyitunk, a nyitvatartást itt tesszük közzé.</p>
+<a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Bunkert+Mozs%C3%A1r+utca+9+1066+Budapest" target="_blank" rel="noopener" data-t="map">Megnyitás a Google Térképen</a></div>
+<div class="card"><img src="img/logo-badge.svg" width="400" height="400" loading="lazy" alt="Empanada City logó: sárga, fodros empanada C betű formában, lila körben"></div>
+</div></section>
+</main>
+
+<footer><div class="in"><a class="logo" href="#top" aria-label="Empanada City"><img src="img/logo-icon.svg" alt="" width="48" height="48"><span>EMPANADA CITY</span></a><span>Mozsár utca 9, 1066 Budapest</span><span><span data-t="by">Az empanadákat készíti:</span> <a href="https://www.gusta-food.com/" target="_blank" rel="noopener">Gusta</a></span></div></footer>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FastFoodRestaurant","name":"Empanada City","servesCuisine":"Argentine","logo":"img/logo-badge.svg","address":{"@type":"PostalAddress","streetAddress":"Mozsár utca 9","postalCode":"1066","addressLocality":"Budapest","addressCountry":"HU"}}</script>
+<script>
+{
+const T={
+en:{n1:'Flavours',n2:'Combos',n3:'Our story',n4:'Find us',go:'How to find us',sub:'Freshly baked Argentine empanadas at Bunkert, near Oktogon. Six flavours, combos, and a bit of Miami in the night.',cta1:'See the combos',cta2:'The flavours',open:'Opening March 2027',h1:'Six flavours, one half-moon',each:'each',
+f1:'Premium beef',d1:'Beef, the best-known Argentine filling.',f2:'Cheeseburger',d2:'Beef, cheddar, onion.',f3:'Ham & cheese',d3:'Cooked ham, gouda and mozzarella.',f4:'Pulled pork BBQ',d4:'Slow-cooked pork, BBQ sauce, onion.',f5:'Spinach & ricotta',d5:'Meat-free: spinach, cheese, onion.',f6:'Chicken paprikash',d6:'Chicken thigh, paprika, tomato, onion.',note:'Soft drinks and water to go with it. Ask us about allergens at the counter.',
+h2:'Combos',h2s:'for hungry nights',h2p:'Empanadas, a drink, chimichurri and salsa golf. Pick a combo and we do the rest.',c1:'3 empanadas and a soft drink, with chimichurri and salsa golf.',c2:'6 empanadas and two soft drinks. For two, or one very hungry person.',c3:'12 empanadas in a box, for the crew or for home.',pop:'Favourite',cn:'Sample prices, final before opening.',
+h3:'What is an empanada?',p1:'Argentina’s hand-held meal: wheat dough folded over a filling into a half-moon. Ours are baked in the oven, not fried.',p2:'The pleated edge is called the repulgue. It seals the dough, and in Argentina its pattern often tells you what’s inside. That pleat became the C of our logo.',k1:'85 grams',k2:'Oven-baked',k3:'No cutlery needed',
+h4:'Empanadas in Budapest since 2019',h4p:'Behind Empanada City is an Argentine living in Budapest who has spent years getting the city to fall for empanadas.',s1:'Empanada Story opens by Nyugati, in-store and delivered via Wolt and NetPincér.',s2t:'Over a thousand orders',s2:'In November and December 2022 alone, we delivered more than 1,200 orders from Nyugati.',s3y:'Then',s3:'Argentines and Hungarians start Gusta together: their own recipes, no preservatives, over 20 flavours for restaurants and caterers.',s4:'Gusta’s empanadas get their own counter in Bunkert’s vaulted room, near Oktogon.',
+h5:'Eat here, or take it to the city',h6:'We’re inside Bunkert bar',p6:'Near Oktogon, in the bar’s vaulted room. We open in March 2027 and will post our opening hours here.',map:'Open in Google Maps',by:'Empanadas made by'},
+es:{n1:'Sabores',n2:'Combos',n3:'Nuestra historia',n4:'Dónde estamos',go:'Cómo llegar',sub:'Empanadas argentinas recién horneadas en Bunkert, cerca de Oktogon. Seis sabores, combos y un poco de Miami en la noche.',cta1:'Ver los combos',cta2:'Los sabores',open:'Abrimos en marzo de 2027',h1:'Seis sabores, una media luna',each:'cada una',
+f1:'Carne premium',d1:'Carne vacuna, el relleno argentino más conocido.',f2:'Cheeseburger',d2:'Carne vacuna, cheddar, cebolla.',f3:'Jamón y queso',d3:'Jamón cocido, gouda y mozzarella.',f4:'Cerdo desmechado BBQ',d4:'Cerdo de cocción lenta, salsa BBQ, cebolla.',f5:'Espinaca y ricota',d5:'Sin carne: espinaca, queso, cebolla.',f6:'Pollo al paprika',d6:'Muslo de pollo, pimentón, tomate, cebolla.',note:'También hay gaseosas y agua. Por alérgenos, preguntanos en la barra.',
+h2:'Combos',h2s:'para noches con hambre',h2p:'Empanadas, bebida, chimichurri y salsa golf. Elegí un combo y del resto nos ocupamos nosotros.',c1:'3 empanadas y una gaseosa, con chimichurri y salsa golf.',c2:'6 empanadas y dos gaseosas. Para dos, o para uno con mucha hambre.',c3:'12 empanadas en caja, para la juntada o para casa.',pop:'El favorito',cn:'Precios de ejemplo, los confirmamos antes de abrir.',
+h3:'¿Qué es una empanada?',p1:'La comida argentina que se come con la mano: masa de trigo doblada sobre el relleno en forma de media luna. Las nuestras van al horno, no fritas.',p2:'El borde trenzado se llama repulgue. Cierra la masa y, en Argentina, muchas veces el dibujo dice qué hay adentro. Ese repulgue es la C de nuestro logo.',k1:'85 gramos',k2:'Al horno',k3:'Sin cubiertos',
+h4:'Empanadas en Budapest desde 2019',h4p:'Detrás de Empanada City hay un argentino que vive en Budapest y hace años trabaja para que la ciudad se enamore de las empanadas.',s1:'Abre Empanada Story junto a Nyugati, en el local y a domicilio por Wolt y NetPincér.',s2t:'Más de mil pedidos',s2:'Solo en noviembre y diciembre de 2022 repartimos más de 1.200 pedidos desde Nyugati.',s3y:'Después',s3:'Argentinos y húngaros arrancan Gusta juntos: recetas propias, sin conservantes, más de 20 sabores para restaurantes y catering.',s4:'Las empanadas de Gusta tienen su propia barra en la sala abovedada de Bunkert, cerca de Oktogon.',
+h5:'Comela acá o llevátela por la ciudad',h6:'Estamos dentro del bar Bunkert',p6:'Cerca de Oktogon, en la sala abovedada del bar. Abrimos en marzo de 2027 y vamos a publicar el horario acá.',map:'Abrir en Google Maps',by:'Empanadas hechas por'}};
+const A={en:{hero:'Baked empanadas on a stone counter in pink and turquoise neon light',c1:'Three empanadas in a paper box with a soft drink and two sauces on pink',c2:'Six empanadas on a tray with two soft drinks and sauces',c3:'Twelve empanadas in an open box',hand:'Hands opening a spinach empanada, with salad and sauces',city:'Friends eating empanadas on a terrace at sunset, facing the Parliament'},
+es:{hero:'Empanadas horneadas sobre una barra de piedra con luz de neón rosa y turquesa',c1:'Tres empanadas en caja con gaseosa y dos salsas sobre fondo rosa',c2:'Seis empanadas en bandeja con dos gaseosas y salsas',c3:'Doce empanadas en una caja abierta',hand:'Manos abriendo una empanada de espinaca, con ensalada y salsas',city:'Amigos comiendo empanadas en una terraza al atardecer, frente al Parlamento'}};
+const ts=[...document.querySelectorAll('[data-t]')],as=[...document.querySelectorAll('[data-a]')];
+T.hu={};ts.forEach(e=>T.hu[e.dataset.t]=e.textContent);A.hu={};as.forEach(e=>A.hu[e.dataset.a]=e.alt);
+const set=l=>{document.documentElement.lang=l;ts.forEach(e=>{const v=T[l][e.dataset.t];if(v!=null)e.textContent=v});as.forEach(e=>{const v=A[l][e.dataset.a];if(v)e.alt=v});document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l))};
+document.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{set(b.dataset.l);try{localStorage.setItem('lang',b.dataset.l)}catch(e){}});
+let s;try{s=localStorage.getItem('lang')}catch(e){}
+if(s&&T[s])set(s);
+}
+</script>
+</body>
+</html>
