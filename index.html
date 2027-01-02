@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Empanada City</title>
-<meta name="claude:search" content="Promotional one-page website for Empanada City, an empanada counter inside the Bunkert bar in Budapest. Night-violet design with a flickering neon sign title, a round C-shaped empanada logo, six flavours, three combos with photos, the founder's empanada story as a timeline and the address. 1980s Miami neon look. Hungarian, English and Spanish.">
+<meta name="claude:search" content="Promotional one-page website for Empanada City, an empanada counter inside the Bunkert bar in Budapest. Night-violet design with a flickering neon sign title, a round badge logo with a filled yellow empanada, six flavours, three combos with photos, the founder's empanada story as a timeline and the address. 1980s Miami neon look. Hungarian, English and Spanish.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Frissen sült empanadák a Bunkertben, Budapesten. Hat íz, kombók, frissen sütve. Mozsár utca 9. Nyitás: 2027. március.">
 <meta property="og:title" content="Empanada City">
@@ -82,7 +82,7 @@ header .btn:hover{background:var(--pinkl);color:var(--night)}
 <div class="act"><a class="btn" href="#kombo" data-t="cta1">Nézd meg a kombókat</a><a class="btn ghost" href="#izek" data-t="cta2">Az ízek</a></div>
 <p class="pill" data-t="open">Nyitás: 2027. március</p>
 </div>
-<figure class="photo"><img src="img/hero.jpg" width="1400" height="933" alt="Sült empanadák kőpulton, rózsaszín és türkiz neonfényben" data-a="hero"><img class="badge" src="img/logo.svg" alt="" width="132" height="132"></figure>
+<figure class="photo"><img src="img/hero.jpg" width="1400" height="933" alt="Sült empanadák kőpulton, mögöttük a világító Empanada City neonlogó" data-a="hero"></figure>
 </div></section>
 
 <style>
@@ -129,7 +129,7 @@ header .btn:hover{background:var(--pinkl);color:var(--night)}
 #kombo{background:var(--deep);padding:clamp(80px,10vw,128px) 0}
 .combos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
 .combo{position:relative;border-radius:28px;overflow:hidden;background:var(--card);box-shadow:0 0 0 2px var(--c),0 0 34px -6px var(--c);display:flex;flex-direction:column}
-.combo img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.combo img{width:100%;aspect-ratio:1;object-fit:cover}
 .combo div{padding:22px 24px 26px;display:flex;flex-direction:column;gap:6px;flex:1}
 .combo h3{font:700 30px/1 Fredoka,sans-serif;color:var(--c)}
 .combo p{color:var(--soft)}
@@ -141,9 +141,9 @@ header .btn:hover{background:var(--pinkl);color:var(--night)}
 <section id="kombo"><div class="in">
 <div class="top"><div><h2><span data-t="h2">Kombók</span> <span class="script" style="color:var(--pinkl);font-size:1.3em;text-shadow:0 0 18px var(--pink)" data-t="h2s">éhes estékre</span></h2></div><p data-t="h2p">Empanada, üdítő, chimichurri és salsa golf. Válassz egy kombót, és a többit mi intézzük.</p></div>
 <div class="combos">
-<article class="combo" style="--c:#ffd23f"><img src="img/combo-solo.jpg" width="900" height="900" loading="lazy" alt="Három empanada papírdobozban, egy üdítő és két szósz rózsaszín háttéren" data-a="c1"><div><h3>Solo</h3><p data-t="c1">3 empanada és egy üdítő, chimichurrival és salsa golffal.</p><strong>2.690 Ft</strong></div></article>
-<article class="combo" style="--c:#19e3d1"><span class="tag" data-t="pop">Kedvenc</span><img src="img/combo-duo.jpg" width="1000" height="667" loading="lazy" alt="Hat empanada egy tálcán, két üdítő és szószok" data-a="c2"><div><h3>Dúo</h3><p data-t="c2">6 empanada és két üdítő. Kettőnek, vagy egy nagyon éhes embernek.</p><strong>5.290 Ft</strong></div></article>
-<article class="combo" style="--c:#ff2d95"><img src="img/combo-docena.jpg" width="900" height="900" loading="lazy" alt="Tizenkét empanada nyitott dobozban" data-a="c3"><div><h3>Docena</h3><p data-t="c3">12 empanada dobozban, a társaságnak vagy otthonra.</p><strong>8.490 Ft</strong></div></article>
+<article class="combo" style="--c:#ffd23f"><img src="img/combo-solo.jpg" width="900" height="900" loading="lazy" alt="Három empanada lila tálcában egy üdítővel, neonfényben" data-a="c1"><div><h3>Solo</h3><p data-t="c1">3 empanada és egy üdítő, chimichurrival és salsa golffal.</p><strong>2.690 Ft</strong></div></article>
+<article class="combo" style="--c:#19e3d1"><span class="tag" data-t="pop">Kedvenc</span><img src="img/combo-duo.jpg" width="900" height="900" loading="lazy" alt="Hat empanada nyitott lila dobozban, két üdítő és szószok" data-a="c2"><div><h3>Dúo</h3><p data-t="c2">6 empanada és két üdítő. Kettőnek, vagy egy nagyon éhes embernek.</p><strong>5.290 Ft</strong></div></article>
+<article class="combo" style="--c:#ff2d95"><img src="img/combo-docena.jpg" width="900" height="900" loading="lazy" alt="Tizenkét empanada sorban egy nyitott lila dobozban" data-a="c3"><div><h3>Docena</h3><p data-t="c3">12 empanada dobozban, a társaságnak vagy otthonra.</p><strong>8.490 Ft</strong></div></article>
 </div>
 <p class="small" data-t="cn">Példa árak, a nyitás előtt véglegesítjük.</p>
 </div></section>
@@ -217,7 +217,7 @@ footer .logo{margin-right:auto}
 <address>Mozsár utca 9<br>1066 Budapest</address>
 <p data-t="p6">Az Oktogon közelében, a bár boltíves termében. 2027 márciusában nyitunk, a nyitvatartást itt tesszük közzé.</p>
 <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Bunkert+Mozs%C3%A1r+utca+9+1066+Budapest" target="_blank" rel="noopener" data-t="map">Megnyitás a Google Térképen</a></div>
-<div class="card"><img src="img/logo.svg" width="400" height="400" loading="lazy" alt="Empanada City logó: sárga empanada lemenő napként, rózsaszín neon körben"></div>
+<div class="card"><img src="img/logo.svg" width="400" height="400" loading="lazy" alt="Empanada City logó: türkiz kör, sárga EMPANADA felirat, sárga empanada és rózsaszín City"></div>
 </div></section>
 </main>
 
@@ -239,8 +239,8 @@ h2:'Combos',h2s:'para noches con hambre',h2p:'Empanadas, bebida, chimichurri y s
 h3:'¿Qué es una empanada?',p1:'La comida que se come con la mano: masa de trigo doblada sobre el relleno en forma de media luna. Las nuestras van al horno, no fritas.',p2:'El borde trenzado se llama repulgue. Cierra la masa y muchas veces el dibujo dice qué hay adentro.',k1:'85 gramos',k2:'Al horno',k3:'Sin cubiertos',
 h4:'Empanadas en Budapest desde 2019',h4p:'Detrás de Empanada City hay un argentino que vive en Budapest y hace años trabaja para que la ciudad se enamore de las empanadas.',s1:'Abre Empanada Story junto a Nyugati, en el local y a domicilio por Wolt y NetPincér.',s2t:'Más de mil pedidos',s2:'Solo en noviembre y diciembre de 2022 repartimos más de 1.200 pedidos desde Nyugati.',s3y:'Después',s3:'Argentinos y húngaros arrancan Gusta juntos: recetas propias, sin conservantes, más de 20 sabores para restaurantes y catering.',s4:'Las empanadas de Gusta tienen su propia barra en la sala abovedada de Bunkert, cerca de Oktogon.',
 h5:'Comela acá o llevátela por la ciudad',h6:'Estamos dentro del bar Bunkert',p6:'Cerca de Oktogon, en la sala abovedada del bar. Abrimos en marzo de 2027 y vamos a publicar el horario acá.',map:'Abrir en Google Maps',by:'Empanadas hechas por'}};
-const A={en:{hero:'Baked empanadas on a stone counter in pink and turquoise neon light',c1:'Three empanadas in a paper box with a soft drink and two sauces on pink',c2:'Six empanadas on a tray with two soft drinks and sauces',c3:'Twelve empanadas in an open box',hand:'Hands opening a spinach empanada, with salad and sauces',city:'Friends eating empanadas on a terrace at sunset, facing the Parliament'},
-es:{hero:'Empanadas horneadas sobre una barra de piedra con luz de neón rosa y turquesa',c1:'Tres empanadas en caja con gaseosa y dos salsas sobre fondo rosa',c2:'Seis empanadas en bandeja con dos gaseosas y salsas',c3:'Doce empanadas en una caja abierta',hand:'Manos abriendo una empanada de espinaca, con ensalada y salsas',city:'Amigos comiendo empanadas en una terraza al atardecer, frente al Parlamento'}};
+const A={en:{hero:'Baked empanadas on a stone counter, the glowing Empanada City neon logo behind',c1:'Three empanadas in a violet tray with a soft drink, in neon light',c2:'Six empanadas in an open violet box with two soft drinks and sauces',c3:'Twelve empanadas in rows in an open violet box',hand:'Hands opening a spinach empanada, with salad and sauces',city:'Friends eating empanadas on a terrace at sunset, facing the Parliament'},
+es:{hero:'Empanadas horneadas sobre una barra de piedra, con el logo de neón detrás',c1:'Tres empanadas en una bandeja violeta con una gaseosa, con luz de neón',c2:'Seis empanadas en una caja violeta abierta con dos gaseosas y salsas',c3:'Doce empanadas en filas en una caja violeta abierta',hand:'Manos abriendo una empanada de espinaca, con ensalada y salsas',city:'Amigos comiendo empanadas en una terraza al atardecer, frente al Parlamento'}};
 const ts=[...document.querySelectorAll('[data-t]')],as=[...document.querySelectorAll('[data-a]')];
 T.hu={};ts.forEach(e=>T.hu[e.dataset.t]=e.textContent);A.hu={};as.forEach(e=>A.hu[e.dataset.a]=e.alt);
 const set=l=>{document.documentElement.lang=l;ts.forEach(e=>{const v=T[l][e.dataset.t];if(v!=null)e.textContent=v});as.forEach(e=>{const v=A[l][e.dataset.a];if(v)e.alt=v});document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l))};
