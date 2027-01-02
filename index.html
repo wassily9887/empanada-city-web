@@ -170,7 +170,7 @@ header .btn:hover{background:var(--pinkl);color:var(--night)}
 <style>
 #tortenet{position:relative;overflow:hidden;padding:clamp(80px,10vw,128px) 0}
 #tortenet .top p{max-width:34em}
-.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;position:relative}
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;position:relative}
 .steps::before{content:"";position:absolute;left:0;right:0;top:15px;height:2px;background:linear-gradient(90deg,var(--turq),var(--pink),var(--orange),var(--sun))}
 .steps li{position:relative;padding-top:50px}
 .steps li::before{content:"";position:absolute;left:0;top:4px;width:24px;height:24px;border-radius:50%;background:var(--night);border:3px solid var(--turq)}
@@ -182,12 +182,11 @@ header .btn:hover{background:var(--pinkl);color:var(--night)}
 @media(max-width:900px){.steps{grid-template-columns:minmax(0,1fr);gap:0}.steps::before{left:11px;right:auto;top:8px;bottom:8px;width:2px;height:auto;background:linear-gradient(var(--turq),var(--pink),var(--orange),var(--sun))}.steps li{padding:0 0 30px 48px}.steps li::before{top:2px}}
 </style>
 <section id="tortenet"><div class="in">
-<div class="top"><div><h2 data-t="h4">Empanadák Budapesten, 2019 óta</h2></div><p data-t="h4p">Az Empanada City mögött egy Budapesten élő argentin áll, aki évek óta azon dolgozik, hogy a város megszeresse az empanadát.</p></div>
+<div class="top"><div><h2 data-t="h4">Empanadák Budapesten, 2022 óta</h2></div><p data-t="h4p">Az Empanada City mögött egy Budapesten élő argentin áll, aki évek óta azon dolgozik, hogy a város megszeresse az empanadát.</p></div>
 <ol class="steps">
-<li><b>2019</b><h3>Empanada Story</h3><p data-t="s1">Megnyílik az Empanada Story a Nyugatinál. Helyben és házhoz is: a Wolton és a NetPincéren.</p></li>
-<li><b>2022</b><h3 data-t="s2t">Ezer rendelés felett</h3><p data-t="s2">Csak 2022 novemberében és decemberében több mint 1.200 rendelést szállítottunk ki a Nyugatiból.</p></li>
-<li><b data-t="s3y">Utána</b><h3>Gusta</h3><p data-t="s3">Argentinok és magyarok közösen elindítják a Gustát: saját receptek, tartósítószer nélkül, több mint 20 íz éttermeknek és cateringnek.</p></li>
-<li><b>2027</b><h3>Empanada City</h3><p data-t="s4">A Gusta empanadái saját pultot kapnak a Bunkert boltíves termében, az Oktogon közelében.</p></li>
+<li><b>2022</b><h3>Nagymező utca</h3><p data-t="s1">Az első saját empanadák a Nagymező utcából indulnak.</p></li>
+<li><b>2024</b><h3 data-t="s2t">Saját márka</h3><p data-t="s2">Megszületik egy igazi márka és arculat az empanadának Budapesten.</p></li>
+<li><b>2027</b><h3>Empanada City</h3><p data-t="s4">Megszületik az Empanada City: saját pult a Bunkert boltíves termében, az Oktogon közelében.</p></li>
 </ol>
 </div></section>
 
@@ -221,7 +220,7 @@ footer .logo{margin-right:auto}
 </div></section>
 </main>
 
-<footer><div class="in"><a class="logo" href="#top" aria-label="Empanada City"><img src="img/logo.svg" alt="" width="48" height="48"><span>EMPANADA CITY</span></a><span>Mozsár utca 9, 1066 Budapest</span><span><span data-t="by">Az empanadákat készíti:</span> <a href="https://www.gusta-food.com/" target="_blank" rel="noopener">Gusta</a></span></div></footer>
+<footer><div class="in"><a class="logo" href="#top" aria-label="Empanada City"><img src="img/logo.svg" alt="" width="48" height="48"><span>EMPANADA CITY</span></a><span>Mozsár utca 9, 1066 Budapest</span><span data-t="open">Nyitás: 2027. március</span></div></footer>
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FastFoodRestaurant","name":"Empanada City","logo":"img/logo.svg","address":{"@type":"PostalAddress","streetAddress":"Mozsár utca 9","postalCode":"1066","addressLocality":"Budapest","addressCountry":"HU"}}</script>
 <script>
@@ -231,14 +230,14 @@ en:{n1:'Flavours',n2:'Combos',n3:'Our story',n4:'Find us',go:'How to find us',su
 f1:'Premium beef',d1:'Seasoned beef, the classic filling.',f2:'Cheeseburger',d2:'Beef, cheddar, onion.',f3:'Ham & cheese',d3:'Cooked ham, gouda and mozzarella.',f4:'Pulled pork BBQ',d4:'Slow-cooked pork, BBQ sauce, onion.',f5:'Spinach & ricotta',d5:'Meat-free: spinach, cheese, onion.',f6:'Chicken paprikash',d6:'Chicken thigh, paprika, tomato, onion.',note:'Soft drinks and water to go with it. Ask us about allergens at the counter.',
 h2:'Combos',h2s:'for hungry nights',h2p:'Empanadas, a drink, chimichurri and salsa golf. Pick a combo and we do the rest.',c1:'3 empanadas and a soft drink, with chimichurri and salsa golf.',c2:'6 empanadas and two soft drinks. For two, or one very hungry person.',c3:'12 empanadas in a box, for the crew or for home.',pop:'Favourite',cn:'Sample prices, final before opening.',
 h3:'What is an empanada?',p1:'A hand-held meal: wheat dough folded over a filling into a half-moon. Ours are baked in the oven, not fried.',p2:'The pleated edge is called the repulgue. It seals the dough, and its pattern often tells you what’s inside.',k1:'85 grams',k2:'Oven-baked',k3:'No cutlery needed',
-h4:'Empanadas in Budapest since 2019',h4p:'Behind Empanada City is an Argentine living in Budapest who has spent years getting the city to fall for empanadas.',s1:'Empanada Story opens by Nyugati, in-store and delivered via Wolt and NetPincér.',s2t:'Over a thousand orders',s2:'In November and December 2022 alone, we delivered more than 1,200 orders from Nyugati.',s3y:'Then',s3:'Argentines and Hungarians start Gusta together: their own recipes, no preservatives, over 20 flavours for restaurants and caterers.',s4:'Gusta’s empanadas get their own counter in Bunkert’s vaulted room, near Oktogon.',
-h5:'Eat here, or take it to the city',h6:'We’re inside Bunkert bar',p6:'Near Oktogon, in the bar’s vaulted room. We open in March 2027 and will post our opening hours here.',map:'Open in Google Maps',by:'Empanadas made by'},
+h4:'Empanadas in Budapest since 2022',h4p:'Behind Empanada City is an Argentine living in Budapest who has spent years getting the city to fall for empanadas.',s1:'The first empanadas of our own start out from Nagymező utca.',s2t:'A brand of our own',s2:'We build a proper brand and identity for empanadas in Budapest.',s4:'Empanada City is born: a counter of its own in the vaulted room at Bunkert, near Oktogon.',
+h5:'Eat here, or take it to the city',h6:'We’re inside Bunkert bar',p6:'Near Oktogon, in the bar’s vaulted room. We open in March 2027 and will post our opening hours here.',map:'Open in Google Maps'},
 es:{n1:'Sabores',n2:'Combos',n3:'Nuestra historia',n4:'Dónde estamos',go:'Cómo llegar',sub:'Empanadas recién horneadas en Bunkert, cerca de Oktogon. Seis sabores, combos y un poco de Miami en la noche.',cta1:'Ver los combos',cta2:'Los sabores',open:'Abrimos en marzo de 2027',h1:'Seis sabores, una media luna',each:'cada una',
 f1:'Carne premium',d1:'Carne vacuna condimentada, el relleno clásico.',f2:'Cheeseburger',d2:'Carne vacuna, cheddar, cebolla.',f3:'Jamón y queso',d3:'Jamón cocido, gouda y mozzarella.',f4:'Cerdo desmechado BBQ',d4:'Cerdo de cocción lenta, salsa BBQ, cebolla.',f5:'Espinaca y ricota',d5:'Sin carne: espinaca, queso, cebolla.',f6:'Pollo al paprika',d6:'Muslo de pollo, pimentón, tomate, cebolla.',note:'También hay gaseosas y agua. Por alérgenos, preguntanos en la barra.',
 h2:'Combos',h2s:'para noches con hambre',h2p:'Empanadas, bebida, chimichurri y salsa golf. Elegí un combo y del resto nos ocupamos nosotros.',c1:'3 empanadas y una gaseosa, con chimichurri y salsa golf.',c2:'6 empanadas y dos gaseosas. Para dos, o para uno con mucha hambre.',c3:'12 empanadas en caja, para la juntada o para casa.',pop:'El favorito',cn:'Precios de ejemplo, los confirmamos antes de abrir.',
 h3:'¿Qué es una empanada?',p1:'La comida que se come con la mano: masa de trigo doblada sobre el relleno en forma de media luna. Las nuestras van al horno, no fritas.',p2:'El borde trenzado se llama repulgue. Cierra la masa y muchas veces el dibujo dice qué hay adentro.',k1:'85 gramos',k2:'Al horno',k3:'Sin cubiertos',
-h4:'Empanadas en Budapest desde 2019',h4p:'Detrás de Empanada City hay un argentino que vive en Budapest y hace años trabaja para que la ciudad se enamore de las empanadas.',s1:'Abre Empanada Story junto a Nyugati, en el local y a domicilio por Wolt y NetPincér.',s2t:'Más de mil pedidos',s2:'Solo en noviembre y diciembre de 2022 repartimos más de 1.200 pedidos desde Nyugati.',s3y:'Después',s3:'Argentinos y húngaros arrancan Gusta juntos: recetas propias, sin conservantes, más de 20 sabores para restaurantes y catering.',s4:'Las empanadas de Gusta tienen su propia barra en la sala abovedada de Bunkert, cerca de Oktogon.',
-h5:'Comela acá o llevátela por la ciudad',h6:'Estamos dentro del bar Bunkert',p6:'Cerca de Oktogon, en la sala abovedada del bar. Abrimos en marzo de 2027 y vamos a publicar el horario acá.',map:'Abrir en Google Maps',by:'Empanadas hechas por'}};
+h4:'Empanadas en Budapest desde 2022',h4p:'Detrás de Empanada City hay un argentino que vive en Budapest y hace años trabaja para que la ciudad se enamore de las empanadas.',s1:'Las primeras empanadas propias salen de la calle Nagymező.',s2t:'Una marca propia',s2:'Desarrollamos una marca y una identidad de verdad para las empanadas en Budapest.',s4:'Nace Empanada City: un mostrador propio en la sala abovedada de Bunkert, cerca de Oktogon.',
+h5:'Comela acá o llevátela por la ciudad',h6:'Estamos dentro del bar Bunkert',p6:'Cerca de Oktogon, en la sala abovedada del bar. Abrimos en marzo de 2027 y vamos a publicar el horario acá.',map:'Abrir en Google Maps'}};
 const A={en:{hero:'Baked empanadas on a stone counter, the glowing Empanada City neon logo behind',c1:'Three empanadas in a violet tray with a soft drink, in neon light',c2:'Six empanadas in an open violet box with two soft drinks and sauces',c3:'Twelve empanadas in rows in an open violet box',hand:'Hands opening a spinach empanada, with salad and sauces',city:'Friends eating empanadas on a terrace at sunset, facing the Parliament'},
 es:{hero:'Empanadas horneadas sobre una barra de piedra, con el logo de neón detrás',c1:'Tres empanadas en una bandeja violeta con una gaseosa, con luz de neón',c2:'Seis empanadas en una caja violeta abierta con dos gaseosas y salsas',c3:'Doce empanadas en filas en una caja violeta abierta',hand:'Manos abriendo una empanada de espinaca, con ensalada y salsas',city:'Amigos comiendo empanadas en una terraza al atardecer, frente al Parlamento'}};
 const ts=[...document.querySelectorAll('[data-t]')],as=[...document.querySelectorAll('[data-a]')];
